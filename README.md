@@ -82,4 +82,4 @@ Your books and progress are kept.
 
 ## Version
 
-Current: **0.2.5**
+Current: **0.2.7**
