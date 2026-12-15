@@ -20,8 +20,9 @@
 **Reading**
 - Right-to-left or left-to-right page turning
 - Tap zones, swipe with finger-follow, double-tap and pinch zoom
+- Swipe down to close a book or a menu
 - **Single**, **Double page** and **Scroll** modes
-- Light, Dark and Black themes
+- Light, Dark, Black and Sepia themes, plus **Lights off** (pure black around the page)
 - Bookmarks and automatic reading progress
 - Fast page loading with pre-rendering of nearby pages
 
@@ -82,4 +83,4 @@ Your books and progress are kept.
 
 ## Version
 
-Current: **0.3.0**
+Current: **0.3.2**
