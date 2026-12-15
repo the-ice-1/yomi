@@ -21,7 +21,8 @@
 - Right-to-left or left-to-right page turning
 - Tap zones, swipe with finger-follow, double-tap and pinch zoom
 - Swipe a book away (up, down or at an angle) to close it; swipe a menu down to close it
-- **Single**, **Double page** and **Scroll** modes
+- **Single** or **Double page**, in page-by-page or **Scroll** mode
+- **Whole page** or **Fill screen** zoom (Fill screen reads through the page with taps, in manga order)
 - Light, Dark, Black and Sepia themes
 - Bookmarks and automatic reading progress
 - Fast page loading with pre-rendering of nearby pages
@@ -83,4 +84,4 @@ Your books and progress are kept.
 
 ## Version
 
-Current: **0.3.3**
+Current: **0.3.4**
