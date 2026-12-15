@@ -39,7 +39,7 @@
 **App**
 - Works fully offline after the first visit
 - Installs like a real app (Home Screen / app drawer / desktop)
-- Built-in **Check for updates** button
+- **Auto update** (on/off in Settings) plus a **Check for updates** button
 - Copy and paste reading progress between devices
 
 ---
@@ -58,7 +58,7 @@ After installing, open Yomi once while online. After that it works with no inter
 
 ## Updating
 
-Settings → **Check for updates**.
+Automatic by default (Settings → Auto update). Or tap Settings → **Check for updates**.
 Your books and progress are kept.
 
 ---
@@ -82,4 +82,4 @@ Your books and progress are kept.
 
 ## Version
 
-Current: **0.2.4**
+Current: **0.2.5**
